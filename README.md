@@ -4,4 +4,19 @@ This is a project for learning purposes about [Laravel Context](https://laravel.
 
 Goal to test
 - [x] Use context in middleware
-- [ ] Use context in queue jobs
+- [x] Use context in queue jobs
+
+
+Deploy
+```
+php artisan sail up -d
+```
+
+Run queue
+```
+php artisan queue:work
+```
+
+Open Project in browser `127.0.0.1`
+
+See logs: `storage/logs/laravel.log`
